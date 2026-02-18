@@ -3,7 +3,7 @@
 ## What is this?
 
 This repository contains two peer-reviewed publications describing the
-development of a certifiably safe algorithm for restricting motion of
+development of a certified algorithm for restricting motion of
 a surgical robot manipulator to a safe volume defined in software by a
 series of planes fixed and oriented in space.  The robot enforces the
 safe volume by producing forces opposing the direction of operator
